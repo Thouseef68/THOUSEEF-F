@@ -45,3 +45,4 @@ Research-focused project using Qiskit for efficient quantum image encoding.
 
 ## 📫 Contact
 📧 Email: thouseefthouseef1234@gmail.com
+🌐 Portfolio: https://thouseef.vercel.app/
