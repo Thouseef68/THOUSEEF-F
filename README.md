@@ -1,7 +1,7 @@
 # THOUSEEF F
 
 # Hi, I'm Thouseef 👋  
-### 🚀 Generative AI Developer | Building Real-World AI Systems
+### 🚀 AI/ML Engineer |Generative AI Developer | Building Real-World AI Systems
 
 ---
 
